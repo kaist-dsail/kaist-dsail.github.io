@@ -612,6 +612,43 @@
    "sci_llm": false
   },
   {
+   "title": "When Data Scaling isn’t Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models",
+   "authors": "Kibum Kim, Kyle Min, Eduardo Escoto, Yueqi Wang, Julian McAuley, Chanyoung Park",
+   "venue": "AAAI 2027",
+   "year": 2027,
+   "type": "main",
+   "theme": "multimodal",
+   "subtheme": null,
+   "secondary": [],
+   "pdf": null,
+   "code": null,
+   "note": null,
+   "also_in": [
+    "NeurIPS 2025 Workshop (MAR)"
+   ],
+   "id": "p178",
+   "sci_llm": false
+  },
+  {
+   "title": "Free-Energy-Inspired Tokenization of Antibody–Antigen Complexes",
+   "authors": "Junseok Lee, Yunhak Oh, Namkyeong Lee, Hyunchul Kim, Chanyoung Park",
+   "venue": "AAAI 2027",
+   "year": 2027,
+   "type": "main",
+   "theme": "ai4sci",
+   "subtheme": "biology-physics",
+   "secondary": [],
+   "pdf": null,
+   "code": null,
+   "note": null,
+   "also_in": [
+    "KDD 2026 Workshop (RelSciFM)"
+   ],
+   "id": "p179",
+   "domain": "biology",
+   "sci_llm": false
+  },
+  {
    "title": "When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification",
    "authors": "Seungyoon Choi, Hyunchul Kim, Yerin Kim, Sangheon Lee, Chanyoung Park",
    "venue": "KDD 2027",
@@ -1481,7 +1518,9 @@
    "pdf": "https://openreview.net/pdf?id=T4NJqDU2Ul",
    "code": null,
    "note": null,
-   "also_in": [],
+   "also_in": [
+    "AAAI 2027 (conference version)"
+   ],
    "id": "p037",
    "domain": "biology",
    "sci_llm": false
@@ -2062,7 +2101,9 @@
    "pdf": "https://openreview.net/pdf?id=WUy1igCXOA",
    "code": null,
    "note": "Spotlight",
-   "also_in": [],
+   "also_in": [
+    "AAAI 2027 (conference version)"
+   ],
    "id": "p067",
    "sci_llm": false
   },
