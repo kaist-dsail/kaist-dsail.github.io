@@ -680,7 +680,10 @@
    ],
    "id": "p156",
    "domain": "materials",
-   "sci_llm": false
+   "sci_llm": false,
+   "links": {
+    "news": "https://n.news.naver.com/mnews/article/277/0005849630?sid=105"
+   }
   },
   {
    "title": "Self-EvolveRec: Self-Evolving Recommender Systems with LLM-based Directional Feedback",
