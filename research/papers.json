@@ -650,7 +650,7 @@
   },
   {
    "title": "When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification",
-   "authors": "Seungyoon Choi, Hyunchul Kim, Yerin Kim, Sangheon Lee, Chanyoung Park",
+   "authors": "Seungyoon Choi*, Hyunchul Kim*, Yerin Kim, Sangheon Lee, Chanyoung Park",
    "venue": "KDD 2027",
    "year": 2027,
    "type": "main",
@@ -1223,7 +1223,7 @@
   },
   {
    "title": "PULSE: Socially-Aware User Representation Modeling Toward Parameter-Efficient Graph Collaborative Filtering",
-   "authors": "Doyun Choi, Cheonwoo Lee, Biniyam Aschalew Tolera, Taewook Ham, Chanyoung Park, Jaemin Yoo",
+   "authors": "Doyun Choi*, Cheonwoo Lee*, Biniyam Aschalew Tolera, Taewook Ham, Chanyoung Park, Jaemin Yoo",
    "venue": "WWW 2026",
    "year": 2026,
    "type": "main",
@@ -1283,7 +1283,7 @@
   },
   {
    "title": "Physics-Embedded Graph Neural Operator for Interaction-Controlled Colloidal Aggregation",
-   "authors": "Yongjoon Choe, Sungwon Kim, Susan E. Burns, Chanyoung Park",
+   "authors": "Yongjoon Choe*, Sungwon Kim*, Susan E. Burns, Chanyoung Park",
    "venue": "Water Research 2026",
    "year": 2026,
    "type": "journal",
@@ -1747,7 +1747,7 @@
   },
   {
    "title": "Disambiguation in Conversational Question Answering in the Era of LLM: A Survey",
-   "authors": "Md Mehrab Tanjim, Yeonjun In, Xiang Chen, Victor S. Bursztyn, Ryan A. Rossi, Sungchul Kim, Guang-Jie Ren, Vaishnavi Muppala, Shun Jiang, Yongsung Kim, Chanyoung Park",
+   "authors": "Md Mehrab Tanjim*, Yeonjun In*, Xiang Chen, Victor S. Bursztyn, Ryan A. Rossi, Sungchul Kim, Guang-Jie Ren, Vaishnavi Muppala, Shun Jiang, Yongsung Kim, Chanyoung Park",
    "venue": "EMNLP 2025",
    "year": 2025,
    "type": "main",
@@ -1783,7 +1783,7 @@
   },
   {
    "title": "Lost in Sequence: Do Large Language Models Understand Sequential Recommendation?",
-   "authors": "Sein Kim, Hongseok Kang, Kibum Kim, Jiwan Kim, Donghyun Kim, Minchul Yang, Kwangjin Oh, Julian McAuley, Chanyoung Park",
+   "authors": "Sein Kim*, Hongseok Kang*, Kibum Kim, Jiwan Kim, Donghyun Kim, Minchul Yang, Kwangjin Oh, Julian McAuley, Chanyoung Park",
    "venue": "KDD 2025",
    "year": 2025,
    "type": "main",
@@ -1845,7 +1845,7 @@
   },
   {
    "title": "On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications",
-   "authors": "Hyeonsoo Jo, Hyunjin Hwang, Fanchen Bu, Soo Yong Lee, Chanyoung Park, Kijung Shin",
+   "authors": "Hyeonsoo Jo*, Hyunjin Hwang*, Fanchen Bu, Soo Yong Lee, Chanyoung Park, Kijung Shin",
    "venue": "KDD 2025",
    "year": 2025,
    "type": "main",
@@ -1884,7 +1884,7 @@
   },
   {
    "title": "Global Context-aware Representation Learning for Spatially Resolved Transcriptomics",
-   "authors": "Yunhak Oh, Junseok Lee, Yeongmin Kim, Sangwoo Seo, Namkyeong Lee, Chanyoung Park",
+   "authors": "Yunhak Oh*, Junseok Lee*, Yeongmin Kim, Sangwoo Seo, Namkyeong Lee, Chanyoung Park",
    "venue": "ICML 2025",
    "year": 2025,
    "type": "main",
@@ -2028,7 +2028,7 @@
   },
   {
    "title": "SIMPLOT: Enhancing Chart Question Answering by Distilling Essentials",
-   "authors": "Wonjoong Kim, Sangwu Park, Yeonjun In, Seokwon Han, Chanyoung Park",
+   "authors": "Wonjoong Kim*, Sangwu Park*, Yeonjun In, Seokwon Han, Chanyoung Park",
    "venue": "NAACL 2025",
    "year": 2025,
    "type": "main",
@@ -2068,7 +2068,7 @@
   },
   {
    "title": "Revisiting Fake News Detection: Towards Temporality-aware Evaluation by Leveraging Engagement Earliness",
-   "authors": "Junghoon Kim, Junmo Lee, Yeonjun In, Kanghoon Yoon, Chanyoung Park",
+   "authors": "Junghoon Kim*, Junmo Lee*, Yeonjun In, Kanghoon Yoon, Chanyoung Park",
    "venue": "WSDM 2025",
    "year": 2025,
    "type": "main",
@@ -2217,7 +2217,7 @@
   },
   {
    "title": "Large Language Models meet Collaborative Filtering: An Efficient All-round LLM-based Recommender System",
-   "authors": "Sein Kim, Hongseok Kang, Seungyoon Choi, Donghyun Kim, Minchul Yang, Chanyoung Park",
+   "authors": "Sein Kim*, Hongseok Kang*, Seungyoon Choi, Donghyun Kim, Minchul Yang, Chanyoung Park",
    "venue": "KDD 2024",
    "year": 2024,
    "type": "main",
@@ -2319,7 +2319,7 @@
   },
   {
    "title": "DSLR: Diversity Enhancement and Structure Learning for Rehearsal-based Graph Continual Learning",
-   "authors": "Seungyoon Choi, Wonjoong Kim, Sungwon Kim, Yeonjun In, Sein Kim, Chanyoung Park",
+   "authors": "Seungyoon Choi*, Wonjoong Kim*, Sungwon Kim, Yeonjun In, Sein Kim, Chanyoung Park",
    "venue": "WWW 2024",
    "year": 2024,
    "type": "main",
@@ -2339,7 +2339,7 @@
   },
   {
    "title": "Adaptive Self-training Framework for Fine-grained Scene Graph Generation",
-   "authors": "Kibum Kim, Kanghoon Yoon, Yeonjun In, Jinyoung Moon, Donghyun Kim, Chanyoung Park",
+   "authors": "Kibum Kim*, Kanghoon Yoon*, Yeonjun In, Jinyoung Moon, Donghyun Kim, Chanyoung Park",
    "venue": "ICLR 2024",
    "year": 2024,
    "type": "main",
@@ -2395,7 +2395,7 @@
   },
   {
    "title": "Density of States Prediction of Crystalline Materials via Prompt-guided Multi-Modal Transformer",
-   "authors": "Namkyeong Lee, Heewoong Noh, Sungwon Kim, Dongmin Hyun, Gyoung S. Na, Chanyoung Park",
+   "authors": "Namkyeong Lee*, Heewoong Noh*, Sungwon Kim, Dongmin Hyun, Gyoung S. Na, Chanyoung Park",
    "venue": "NeurIPS 2023",
    "year": 2023,
    "type": "main",
@@ -2417,7 +2417,7 @@
   },
   {
    "title": "MUSE: Music Recommender System with Shuffle Play Recommendation Enhancement",
-   "authors": "Yunhak Oh, Sukwon Yun, Dongmin Hyun, Sein Kim, Chanyoung Park",
+   "authors": "Yunhak Oh*, Sukwon Yun*, Dongmin Hyun, Sein Kim, Chanyoung Park",
    "venue": "CIKM 2023",
    "year": 2023,
    "type": "main",
@@ -2452,7 +2452,7 @@
   },
   {
    "title": "Structural Mixup for Graph Neural Networks",
-   "authors": "Junghurn Kim, Sukwon Yun, Chanyoung Park",
+   "authors": "Junghurn Kim*, Sukwon Yun*, Chanyoung Park",
    "venue": "CIKM 2023",
    "year": 2023,
    "type": "main",
@@ -2468,7 +2468,7 @@
   },
   {
    "title": "Similarity Preserving Adversarial Graph Contrastive Learning",
-   "authors": "Yeonjun In, Kanghoon Yoon, Chanyoung Park",
+   "authors": "Yeonjun In*, Kanghoon Yoon*, Chanyoung Park",
    "venue": "KDD 2023",
    "year": 2023,
    "type": "main",
@@ -2617,7 +2617,7 @@
   },
   {
    "title": "Unbiased Heterogeneous Scene Graph Generation with Relation-aware Message Passing Neural Network",
-   "authors": "Kanghoon Yoon, Kibum Kim, Jinyoung Moon, Chanyoung Park",
+   "authors": "Kanghoon Yoon*, Kibum Kim*, Jinyoung Moon, Chanyoung Park",
    "venue": "AAAI 2023",
    "year": 2023,
    "type": "main",
@@ -3141,7 +3141,7 @@
   {
    "id": "p122",
    "title": "Single-cell RNA Sequencing Data Imputation Using Bi-level Feature Propagation",
-   "authors": "Junseok Lee, Sukwon Yun, Yeongmin Kim, Tianlong Chen, Manolis Kellis, Chanyoung Park",
+   "authors": "Junseok Lee*, Sukwon Yun*, Yeongmin Kim, Tianlong Chen, Manolis Kellis, Chanyoung Park",
    "venue": "Briefings in Bioinformatics 2024",
    "year": 2024,
    "type": "journal",
@@ -3316,7 +3316,7 @@
   },
   {
    "title": "A New DAWN for Fake News Detection: Leveraging Engagement Earliness for Temporality-aware Evaluation",
-   "authors": "Junghoon Kim, Junmo Lee, Yeonjun In, Kanghoon Yoon, Chanyoung Park",
+   "authors": "Junghoon Kim*, Junmo Lee*, Yeonjun In, Kanghoon Yoon, Chanyoung Park",
    "venue": "ACM TIST 2026",
    "year": 2026,
    "type": "journal",
@@ -3514,7 +3514,7 @@
   },
   {
    "title": "Physics-Embedded Graph Neural Operator for Interaction-Controlled Colloidal Aggregation",
-   "authors": "Yongjoon Choe, Sungwon Kim, Susan E. Burns, Chanyoung Park",
+   "authors": "Yongjoon Choe*, Sungwon Kim*, Susan E. Burns, Chanyoung Park",
    "venue": "KDD 2026 Workshop (RelSciFM)",
    "year": 2026,
    "type": "workshop",
@@ -3725,7 +3725,7 @@
   },
   {
    "title": "Density of States Prediction of Crystalline Materials via Prompt-guided Multi-Modal Transformer",
-   "authors": "Namkyeong Lee, Heewoong Noh, Sungwon Kim, Dongmin Hyun, Gyoung S. Na, Chanyoung Park",
+   "authors": "Namkyeong Lee*, Heewoong Noh*, Sungwon Kim, Dongmin Hyun, Gyoung S. Na, Chanyoung Park",
    "venue": "ICLR 2023 ML4Materials Workshop",
    "year": 2023,
    "type": "workshop",
