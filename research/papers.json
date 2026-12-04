@@ -709,7 +709,7 @@
    "theme": "ai4sci",
    "subtheme": "molecules-materials",
    "secondary": [],
-   "pdf": "https://openreview.net/pdf?id=6UlOrnEUHL",
+   "pdf": "https://openreview.net/forum?id=yMLPNBz9ZT",
    "code": null,
    "note": null,
    "also_in": [
@@ -785,7 +785,7 @@
    "theme": "ai4sci",
    "subtheme": "molecules-materials",
    "secondary": [],
-   "pdf": "https://openreview.net/pdf?id=4UtSgrJJ8N",
+   "pdf": "https://arxiv.org/abs/2602.07543",
    "code": "https://github.com/HeewoongNoh/MSP-LLM",
    "note": null,
    "also_in": [
@@ -823,7 +823,7 @@
    "theme": "ai4sci",
    "subtheme": "biology-physics",
    "secondary": [],
-   "pdf": "https://www.biorxiv.org/content/10.64898/2026.07.08.737142v1.full",
+   "pdf": "https://openreview.net/forum?id=gQsgSLZBj4",
    "code": "https://github.com/Yoonho-Lee-AI4Science/STRATA",
    "note": null,
    "also_in": [],
@@ -1459,7 +1459,7 @@
    "secondary": [
     "llm"
    ],
-   "pdf": "https://openreview.net/pdf?id=4UtSgrJJ8N",
+   "pdf": "https://arxiv.org/abs/2602.07543",
    "code": "https://github.com/HeewoongNoh/MSP-LLM",
    "note": null,
    "also_in": [
@@ -1554,7 +1554,7 @@
    "theme": "ai4sci",
    "subtheme": "molecules-materials",
    "secondary": [],
-   "pdf": "https://openreview.net/pdf?id=6UlOrnEUHL",
+   "pdf": "https://openreview.net/forum?id=yMLPNBz9ZT",
    "code": null,
    "note": null,
    "also_in": [
@@ -1629,7 +1629,7 @@
    "secondary": [
     "llm"
    ],
-   "pdf": "https://openreview.net/forum?id=O2irXCLp3q",
+   "pdf": "https://arxiv.org/abs/2602.07543",
    "code": "https://github.com/HeewoongNoh/MSP-LLM",
    "note": null,
    "also_in": [
