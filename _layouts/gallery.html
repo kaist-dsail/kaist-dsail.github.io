@@ -235,11 +235,13 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:13px;border-top:1px soli
 
 .phead{padding:56px 0 8px}
 .phead a.back{display:inline-block;font-size:14px;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule);margin-bottom:18px}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px;padding:24px 0 48px}
-.gal figure{margin:0}
-.gal img{width:100%;border-radius:8px;display:block;background:var(--surface)}
-.gal figcaption{margin-bottom:8px;font-size:14.5px;color:var(--ink-2)}
-@media (max-width:860px){.gal{grid-template-columns:1fr}}
+/* Justified rows: photos in a row share one height, widths follow each photo's ratio (--r, set by the script below) */
+.gal{display:flex;flex-wrap:wrap;gap:28px 16px;padding:24px 0 48px}
+.gal::after{content:"";flex-grow:999}
+.gal figure{--r:1.3333;margin:0;min-width:0;flex:var(--r) 1 calc(var(--r) * 300px)}
+.gal img{width:100%;aspect-ratio:var(--r);object-fit:cover;border-radius:8px;display:block;background:var(--surface)}
+.gal figcaption{margin-top:8px;font-size:14.5px;color:var(--ink-2)}
+@media (max-width:860px){.gal figure{flex-basis:100%}.gal::after{display:none}}
 
 </style>
 </head>
@@ -251,10 +253,14 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:13px;border-top:1px soli
 <main class="wrap">
   <div class="phead"><a class="back" href="/photo/">← All photos</a><h1>{{ page.heading }}</h1></div>
   {% assign pics = site.data[page.data] %}
-  <div class="gal">{% for pic in pics %}<figure>{% if pic.info %}<figcaption>{{ pic.info }}</figcaption>{% endif %}<img src="/images/activity/{{ page.folder }}/{{ pic.image }}" alt="{{ pic.info }}" loading="lazy"></figure>{% endfor %}</div>
+  <div class="gal">{% for pic in pics %}<figure><img src="/images/activity/{{ page.folder }}/{{ pic.image }}" alt="{{ pic.info }}" loading="lazy">{% if pic.info %}<figcaption>{{ pic.info }}</figcaption>{% endif %}</figure>{% endfor %}</div>
 </main>
 <footer><div class="wrap">© DSAIL, KAIST. Data Science &amp; Artificial Intelligence Lab.</div></footer>
 <script>
+(function(){document.querySelectorAll('.gal img').forEach(function(img){
+  var set=function(){if(img.naturalWidth)img.parentNode.style.setProperty('--r',(img.naturalWidth/img.naturalHeight).toFixed(4))};
+  if(img.complete)set();else img.addEventListener('load',set);
+})})();
 (function(){var nd=document.querySelector('header.top nav .nd');if(!nd)return;
   var btn=nd.querySelector('.ndt');
   var set=function(open){nd.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false')};
