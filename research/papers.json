@@ -1275,7 +1275,7 @@
    "secondary": [
     "multimodal"
    ],
-   "pdf": null,
+   "pdf": "https://dl.acm.org/doi/10.1145/3872963",
    "code": "https://github.com/ptkjw1997/DGMRec",
    "note": null,
    "also_in": [
