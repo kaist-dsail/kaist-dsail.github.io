@@ -620,8 +620,8 @@
    "theme": "multimodal",
    "subtheme": null,
    "secondary": [],
-   "pdf": null,
-   "code": null,
+   "pdf": "https://arxiv.org/abs/2612.14188",
+   "code": "https://github.com/rlqja1107/SGCR-Vid",
    "note": null,
    "also_in": [
     "NeurIPS 2025 Workshop (MAR)"
@@ -2102,7 +2102,7 @@
    "subtheme": null,
    "secondary": [],
    "pdf": "https://openreview.net/pdf?id=WUy1igCXOA",
-   "code": null,
+   "code": "https://github.com/rlqja1107/SGCR-Vid",
    "note": "Spotlight",
    "also_in": [
     "AAAI 2027 (conference version)"
