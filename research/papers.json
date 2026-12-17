@@ -637,7 +637,9 @@
    "type": "main",
    "theme": "multimodal",
    "subtheme": null,
-   "secondary": [],
+   "secondary": [
+    "llm"
+   ],
    "pdf": null,
    "code": null,
    "note": null,
