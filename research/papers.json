@@ -1,6 +1,6 @@
 {
  "lab": "DSAIL @ KAIST",
- "updated": "2026-11-24",
+ "updated": "2026-12-18",
  "themes": [
   {
    "id": "graph",
@@ -540,22 +540,6 @@
    "sci_llm": false
   },
   {
-   "title": "ActiveSaddler: Automated Curriculum Learning for Agent Harness Optimization",
-   "authors": "Sungho Park, Wonjoong Kim, Jue Zhang, Wook-Shin Han, Pengfei Gao, Chanyoung Park, Yongqiang Yao, Rao Fu, Elsie Nallipogu, Qingwei Lin, Victor Rühle",
-   "venue": "Preprint",
-   "year": 2026,
-   "type": "preprint",
-   "theme": "llm",
-   "subtheme": null,
-   "secondary": [],
-   "pdf": "https://arxiv.org/abs/2610.00906",
-   "code": "https://github.com/microsoft/AutoSaddler/tree/feat/activesaddler",
-   "note": null,
-   "also_in": [],
-   "id": "p169",
-   "sci_llm": false
-  },
-  {
    "title": "Personalizing Embodied Multimodal Large Language Model Agents over Long-term User Interactions",
    "authors": "Jeongeun Lee, Chanyoung Park, Dongha Lee",
    "venue": "Preprint",
@@ -609,6 +593,91 @@
    "note": null,
    "also_in": [],
    "id": "p007",
+   "sci_llm": false
+  },
+  {
+   "title": "Coordinates Are Labels, Not Physics: Breaking the Coordinate Shortcut in Neural Surrogates",
+   "authors": "Sungwon Kim, Juho Song, Seungmin Shin, Guimok Cho, Sangkook Kim, Chanyoung Park",
+   "venue": "ICLR 2027",
+   "year": 2027,
+   "type": "main",
+   "theme": "ai4sci",
+   "subtheme": "biology-physics",
+   "secondary": [],
+   "pdf": null,
+   "code": null,
+   "note": null,
+   "also_in": [],
+   "id": "p180",
+   "domain": "engineering",
+   "sci_llm": false
+  },
+  {
+   "title": "GxEvo: Evolutionary Search for Transcriptome-Conditioned Molecular Design",
+   "authors": "Hoyoung Choi, Heewoong Noh, Namkyeong Lee, Chanyoung Park",
+   "venue": "ICLR 2027",
+   "year": 2027,
+   "type": "main",
+   "theme": "ai4sci",
+   "subtheme": "biology-physics",
+   "secondary": [],
+   "pdf": null,
+   "code": null,
+   "note": null,
+   "also_in": [],
+   "id": "p181",
+   "domain": "drugs",
+   "sci_llm": false
+  },
+  {
+   "title": "Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents",
+   "authors": "Jiwan Kim, Kibum Kim, Byung-Kwan Lee, Chanyoung Park",
+   "venue": "ICLR 2027",
+   "year": 2027,
+   "type": "main",
+   "theme": "multimodal",
+   "subtheme": null,
+   "secondary": [],
+   "pdf": null,
+   "code": null,
+   "note": null,
+   "also_in": [],
+   "id": "p182",
+   "sci_llm": false
+  },
+  {
+   "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Evaluation",
+   "authors": "Yeonjun In, Jayakumar Subramanian, Sungchul Kim, Uttaran Bhattacharya, Wonjoong Kim, Sangwu Park, Somdeb Sarkhel, Chanyoung Park, Mehrab Tanjim",
+   "venue": "ICLR 2027",
+   "year": 2027,
+   "type": "main",
+   "theme": "llm",
+   "subtheme": null,
+   "secondary": [],
+   "pdf": "https://arxiv.org/abs/2603.25001",
+   "code": "https://github.com/yeonjun-in/MP-Bench",
+   "note": null,
+   "also_in": [
+    "ICML 2026 Workshop (Failure Modes of Agentic AI)",
+    "KDD 2026 Workshop (Agentic SE)"
+   ],
+   "id": "p183",
+   "sci_llm": false
+  },
+  {
+   "title": "ActiveSaddler: Automated Curriculum Learning for Agent Harness Optimization",
+   "authors": "Sungho Park, Wonjoong Kim, Jue Zhang, Wook-Shin Han, Pengfei Gao, Chanyoung Park, Yongqiang Yao, Rao Fu, Elsie Nallipogu, Qingwei Lin, Victor Rühle",
+   "venue": "ICLR 2027",
+   "year": 2027,
+   "type": "main",
+   "theme": "llm",
+   "subtheme": null,
+   "secondary": [],
+   "pdf": "https://arxiv.org/abs/2610.00906",
+   "code": "https://github.com/microsoft/AutoSaddler/tree/feat/activesaddler",
+   "note": null,
+   "also_in": [],
+   "id": "p169",
    "sci_llm": false
   },
   {
@@ -1425,7 +1494,8 @@
    "code": "https://github.com/yeonjun-in/MP-Bench",
    "note": null,
    "also_in": [
-    "KDD 2026 Workshop (Agentic SE)"
+    "KDD 2026 Workshop (Agentic SE)",
+    "ICLR 2027 (conference version)"
    ],
    "id": "p032",
    "sci_llm": false
@@ -3570,7 +3640,8 @@
    "code": "https://github.com/yeonjun-in/MP-Bench",
    "note": null,
    "also_in": [
-    "ICML 2026 Workshop (Failure Modes of Agentic AI) (workshop version)"
+    "ICML 2026 Workshop (Failure Modes of Agentic AI) (workshop version)",
+    "ICLR 2027 (conference version)"
    ],
    "id": "p145",
    "sci_llm": false
