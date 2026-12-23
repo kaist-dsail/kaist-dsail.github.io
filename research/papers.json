@@ -1,6 +1,6 @@
 {
  "lab": "DSAIL @ KAIST",
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "themes": [
   {
    "id": "graph",
@@ -110,14 +110,14 @@
     "How do models acquire compositional visual reasoning?"
    ],
    "representative": [
+    "p182",
     "p013",
     "p014",
     "p024",
     "p061",
     "p064",
     "p076",
-    "p079",
-    "p093"
+    "p079"
    ],
    "short": "Multimodal",
    "flow": [
@@ -159,14 +159,14 @@
     "Which parts of a large model's computation — tokens, attention, decoding steps — can be dropped without losing what matters?"
    ],
    "representative": [
+    "p182",
     "p018",
     "p021",
     "p022",
     "p162",
     "p003",
     "p159",
-    "p049",
-    "p063"
+    "p049"
    ],
    "short": "Agents",
    "flow": [
@@ -238,14 +238,14 @@
     }
    ],
    "representative": [
+    "p180",
+    "p181",
     "p164",
     "p017",
     "p023",
     "p028",
     "p057",
-    "p068",
-    "p082",
-    "p090"
+    "p068"
    ],
    "short": "AI for Science",
    "flow": [
@@ -299,6 +299,7 @@
      "name": "Drug discovery",
      "question": "Interaction models, delivery-system screening, and collaborative agents for therapeutic design.",
      "papers": [
+      "p181",
       "p028",
       "p046",
       "p087",
@@ -308,7 +309,8 @@
       "p028": "Collaborative LLM agents for drug discovery",
       "p046": "3D interaction pre-training for molecular relational learning",
       "p087": "Shift-robust molecular relational learning",
-      "p163": "Lipid nanoparticle screening"
+      "p163": "Lipid nanoparticle screening",
+      "p181": "Transcriptome-conditioned molecular design"
      },
      "id": "drugs"
     },
@@ -339,6 +341,7 @@
      "name": "Engineering & physical simulation",
      "question": "Equivariant and physics-embedded models and neural operators for computational fluid dynamics, meshes, and PDEs, plus graph learning for circuit design.",
      "papers": [
+      "p180",
       "p056",
       "p017",
       "p029",
@@ -352,7 +355,8 @@
       "p029": "Physics-embedded neural operator for colloidal aggregation",
       "p035": "Mesh rewiring for fluid dynamics simulation",
       "p051": "Subcircuit matching in large netlists",
-      "p036": "Netlist-to-text alignment with LLMs"
+      "p036": "Netlist-to-text alignment with LLMs",
+      "p180": "Breaking coordinate shortcuts in neural PDE surrogates"
      },
      "id": "engineering"
     },
@@ -3898,6 +3902,7 @@
    "name": "Multimodal & embodied agents",
    "blurb": "Vision-language models that act, and agents that read charts and video.",
    "papers": [
+    "p182",
     "p041",
     "p064",
     "p013",
