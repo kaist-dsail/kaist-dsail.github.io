@@ -649,7 +649,7 @@
   },
   {
    "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Evaluation",
-   "authors": "Yeonjun In, Jayakumar Subramanian, Sungchul Kim, Uttaran Bhattacharya, Wonjoong Kim, Sangwu Park, Somdeb Sarkhel, Chanyoung Park, Mehrab Tanjim",
+   "authors": "Yeonjun In, Jayakumar Subramanian, Sungchul Kim, Uttaran Bhattacharya, Wonjoong Kim, Sangwu Park, Somdeb Sarkhel, Chanyoung Park†, Mehrab Tanjim",
    "venue": "ICLR 2027",
    "year": 2027,
    "type": "main",
@@ -1315,7 +1315,7 @@
   },
   {
    "title": "RAG-Enhanced Collaborative LLM Agents for Drug Discovery",
-   "authors": "Namkyeong Lee, Edward De Brouwer, Ehsan Hajiramezanali, Tommaso Biancalani, Chanyoung Park, Gabriele Scalia",
+   "authors": "Namkyeong Lee, Edward De Brouwer, Ehsan Hajiramezanali, Tommaso Biancalani, Chanyoung Park†, Gabriele Scalia",
    "venue": "AAAI 2026",
    "year": 2026,
    "type": "main",
@@ -1485,7 +1485,7 @@
   },
   {
    "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation",
-   "authors": "Yeonjun In, Mehrab Tanjim, Jayakumar Subramanian, Sungchul Kim, Uttaran Bhattacharya, Wonjoong Kim, Sangwu Park, Somdeb Sarkhel, Chanyoung Park",
+   "authors": "Yeonjun In, Mehrab Tanjim, Jayakumar Subramanian, Sungchul Kim, Uttaran Bhattacharya, Wonjoong Kim, Sangwu Park, Somdeb Sarkhel, Chanyoung Park†",
    "venue": "ICML 2026 Workshop (Failure Modes of Agentic AI)",
    "year": 2026,
    "type": "workshop",
@@ -2225,7 +2225,7 @@
   },
   {
    "title": "Vision Language Model is NOT All You Need: Augmentation Strategies for Molecule Language Models",
-   "authors": "Namkyeong Lee, Siddhartha Laghuvarapu, Chanyoung Park, Jimeng Sun",
+   "authors": "Namkyeong Lee, Siddhartha Laghuvarapu, Chanyoung Park†, Jimeng Sun",
    "venue": "CIKM 2024",
    "year": 2024,
    "type": "main",
@@ -3547,7 +3547,7 @@
   },
   {
    "title": "RAG-Enhanced Collaborative LLM Agents for Drug Discovery",
-   "authors": "Namkyeong Lee, Edward De Brouwer, Ehsan Hajiramezanali, Tommaso Biancalani, Chanyoung Park, Gabriele Scalia",
+   "authors": "Namkyeong Lee, Edward De Brouwer, Ehsan Hajiramezanali, Tommaso Biancalani, Chanyoung Park†, Gabriele Scalia",
    "venue": "NeurIPS 2025 AI4Science Workshop",
    "year": 2025,
    "type": "workshop",
@@ -3568,7 +3568,7 @@
   },
   {
    "title": "RAG-Enhanced Collaborative LLM Agents for Drug Discovery",
-   "authors": "Namkyeong Lee, Edward De Brouwer, Ehsan Hajiramezanali, Tommaso Biancalani, Chanyoung Park, Gabriele Scalia",
+   "authors": "Namkyeong Lee, Edward De Brouwer, Ehsan Hajiramezanali, Tommaso Biancalani, Chanyoung Park†, Gabriele Scalia",
    "venue": "ICLR 2025 MLGenX Workshop",
    "year": 2025,
    "type": "workshop",
@@ -3631,7 +3631,7 @@
   },
   {
    "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation",
-   "authors": "Yeonjun In, Mehrab Tanjim, Jayakumar Subramanian, Sungchul Kim, Uttaran Bhattacharya, Wonjoong Kim, Sangwu Park, Somdeb Sarkhel, Chanyoung Park",
+   "authors": "Yeonjun In, Mehrab Tanjim, Jayakumar Subramanian, Sungchul Kim, Uttaran Bhattacharya, Wonjoong Kim, Sangwu Park, Somdeb Sarkhel, Chanyoung Park†",
    "venue": "KDD 2026 Workshop (Agentic SE)",
    "year": 2026,
    "type": "workshop",
@@ -3762,7 +3762,7 @@
   },
   {
    "title": "Vision Language Model is NOT All You Need: Augmentation Strategies for Molecule Language Models",
-   "authors": "Namkyeong Lee, Siddhartha Laghuvarapu, Chanyoung Park, Jimeng Sun",
+   "authors": "Namkyeong Lee, Siddhartha Laghuvarapu, Chanyoung Park†, Jimeng Sun",
    "venue": "ACL 2024 Language+Molecules Workshop",
    "year": 2024,
    "type": "workshop",
