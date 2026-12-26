@@ -1,6 +1,6 @@
 {
  "lab": "DSAIL @ KAIST",
- "updated": "2026-12-23",
+ "updated": "2026-12-26",
  "themes": [
   {
    "id": "graph",
@@ -732,8 +732,8 @@
    "theme": "timeseries",
    "subtheme": null,
    "secondary": [],
-   "pdf": null,
-   "code": null,
+   "pdf": "https://arxiv.org/abs/2612.34192",
+   "code": "https://github.com/seungyoon-Choi/TS-C3",
    "note": null,
    "also_in": [],
    "id": "p176",
