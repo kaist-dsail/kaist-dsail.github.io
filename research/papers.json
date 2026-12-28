@@ -1,6 +1,6 @@
 {
  "lab": "DSAIL @ KAIST",
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "themes": [
   {
    "id": "graph",
@@ -608,7 +608,7 @@
    "theme": "ai4sci",
    "subtheme": "biology-physics",
    "secondary": [],
-   "pdf": null,
+   "pdf": "https://openreview.net/forum?id=Td87itrJu6",
    "code": null,
    "note": null,
    "also_in": [],
@@ -625,7 +625,7 @@
    "theme": "ai4sci",
    "subtheme": "biology-physics",
    "secondary": [],
-   "pdf": null,
+   "pdf": "https://openreview.net/forum?id=5RnAhz1Hfh",
    "code": null,
    "note": null,
    "also_in": [],
@@ -644,7 +644,7 @@
    "secondary": [
     "llm"
    ],
-   "pdf": null,
+   "pdf": "https://openreview.net/forum?id=avL29Lomou",
    "code": null,
    "note": null,
    "also_in": [],
@@ -660,7 +660,7 @@
    "theme": "llm",
    "subtheme": null,
    "secondary": [],
-   "pdf": "https://arxiv.org/abs/2603.25001",
+   "pdf": "https://openreview.net/forum?id=oBaY1EFz6z",
    "code": "https://github.com/yeonjun-in/MP-Bench",
    "note": null,
    "also_in": [
@@ -679,7 +679,7 @@
    "theme": "llm",
    "subtheme": null,
    "secondary": [],
-   "pdf": "https://arxiv.org/abs/2610.00906",
+   "pdf": "https://openreview.net/forum?id=xmpyzuagpu",
    "code": "https://github.com/microsoft/AutoSaddler/tree/feat/activesaddler",
    "note": null,
    "also_in": [],
@@ -714,7 +714,7 @@
    "subtheme": "biology-physics",
    "secondary": [],
    "pdf": "https://arxiv.org/abs/2612.23719",
-   "code": null,
+   "code": "https://github.com/Junseok0207/AbAgTokens",
    "note": null,
    "also_in": [
     "KDD 2026 Workshop (RelSciFM)"
@@ -1595,7 +1595,7 @@
    "subtheme": "biology-physics",
    "secondary": [],
    "pdf": "https://openreview.net/pdf?id=T4NJqDU2Ul",
-   "code": null,
+   "code": "https://github.com/Junseok0207/AbAgTokens",
    "note": null,
    "also_in": [
     "AAAI 2027 (conference version)"
