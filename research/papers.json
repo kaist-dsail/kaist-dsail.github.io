@@ -1,6 +1,6 @@
 {
  "lab": "DSAIL @ KAIST",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "themes": [
   {
    "id": "graph",
@@ -1389,7 +1389,7 @@
    "theme": "ai4sci",
    "subtheme": "molecules-materials",
    "secondary": [],
-   "pdf": "https://arxiv.org/abs/2604.27297",
+   "pdf": "https://openreview.net/forum?id=8ar88hbtVG",
    "code": "https://github.com/ngs00/mci",
    "note": null,
    "also_in": [],
